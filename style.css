@@ -1,0 +1,33 @@
+/* Madison Birky 10/16/25. I changed the paragraphs to pink and font size. All the headings have a changed font family and size*/
+
+p {
+color: light pink;
+  font-size: 20pt;
+  
+}
+
+body {
+  background-color: beige;
+}
+
+h1{
+
+  color: black;
+  font-size: 30pt;
+  font-family: "Arial"; 
+}
+h2{
+  color: black;
+  font-size: 25pt;
+  font-family: "Arial";
+}
+h3{
+  color: black;
+  font-size: 25pt;
+  font-family: "Arial";
+}
+ul {
+  color: black;
+  font-size: 20pt;
+  font-family: "Arial"
+}
